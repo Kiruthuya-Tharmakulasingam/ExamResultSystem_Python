@@ -1,0 +1,8 @@
+S001,Kiruthuya,Python,78
+S002,Abisha,Python,45
+S003,Thushiyanthini,Python,88
+S004,Roshany,Python,99
+S005,Sujeeththan,Python,67
+S006,Thasmika,Python,28
+S007,Ushantha,Python,72
+S008,Ramsan,Python,32

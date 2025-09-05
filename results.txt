@@ -1,0 +1,17 @@
+S001,Kiruthuya,Python,78,A
+S002,Abisha,Python,45,F
+S003,Thushiyanthini,Python,88,A
+S004,Roshany,Python,99,A
+S005,Sujeeththan,Python,67,B
+S006,Thasmika,Python,28,F
+S007,Ushantha,Python,72,B
+S008,Ramsan,Python,32,F
+
+--- Report ---
+Total Students: 8
+Passed: 5 (62.50%)
+Failed: 3 (37.50%)
+Average Mark: 63.62
+Highest Mark: 99
+Lowest Mark: 28
+Found: S001 - Kiruthuya - Python - 78 - Grade A
