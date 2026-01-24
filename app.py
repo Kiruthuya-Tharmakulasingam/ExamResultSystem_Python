@@ -59,4 +59,7 @@ def report():
         "total_students": len(marks),
         "passed": passed,
         "failed": failed,
-        "average": round(sum(ma
+        "average": round(sum(marks) / len(marks), 2),
+        "highest": max(marks),
+        "lowest": min(marks)
+    })
